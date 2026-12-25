@@ -1,10 +1,10 @@
 # High-Impact CS Project Ideas (Student Edition)
 
-![Docs](https://img.shields.io/badge/docs-58+-blue)
-![Last Updated](https://img.shields.io/badge/last%20updated-2026--03--30-brightgreen)
+![Markdown files](https://img.shields.io/badge/Markdown%20files-63-blue)
+![Content inventory](https://img.shields.io/badge/content%20inventory-2026--12--25-blue)
 ![License](https://img.shields.io/badge/license-MIT-black)
 
-Updated stats: 58+ markdown guides and templates.
+Repository inventory (25 December 2026): 63 Markdown files in total, including indexes, README, governance documents, trackers and guides. This includes 31 numbered core guides under `guides/`; FAST-specific and platform-specific collections are additional supporting material. File counts do not establish factual freshness or external-link validity.
 
 A curated list of practical software project ideas focused on real student and campus problems.
 
@@ -89,6 +89,10 @@ This repository focuses on:
 - portfolio-ready implementation paths
 
 Note: No idea can be guaranteed as "never done before", but these are underserved and can be made unique with local context, language support, and strong execution.
+
+## Content and freshness boundary
+
+The file inventory distinguishes the 31 numbered core guides from supporting FAST/platform collections and repository documentation. The 63-file total is not a claim that there are 63 standalone learning guides. External links and time-sensitive course, scholarship, platform and job information have not been revalidated in this inventory pass; consult [`LAST_VERIFIED.md`](LAST_VERIFIED.md) and treat overdue entries as requiring review.
 
 ## Extended Documentation
 
