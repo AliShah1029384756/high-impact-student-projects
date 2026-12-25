@@ -1,6 +1,8 @@
 # Complete CS Learning and Productivity Guide (Index)
 
-![Last Reviewed](https://img.shields.io/badge/last%20reviewed-2026--03--30-brightgreen)
+![Inventory reviewed](https://img.shields.io/badge/file%20inventory-2026--12--25-blue)
+
+> The repository structure and guide inventory were reviewed on 25 December 2026. This does not mean external links or time-sensitive recommendations were revalidated; see [`LAST_VERIFIED.md`](../LAST_VERIFIED.md).
 
 This folder contains detailed, separate documents for each major heading in the complete student guide.
 
